@@ -1,0 +1,2 @@
+Assumption checks
+Shapiro-Wilk W = 0.734884, p = 0.000000
